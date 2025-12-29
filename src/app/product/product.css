@@ -1,0 +1,73 @@
+/* Container: Creates a responsive grid */
+.card-container {
+  display: grid;
+  /* Automatically fits as many columns as possible (min 280px each) */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #f9f9f9;
+}
+
+/* Individual Card Styling */
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #eee;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Styling */
+.product-img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain; /* Keeps image proportions without cropping */
+  margin-bottom: 1rem;
+  border-radius: 10px;
+}
+
+/* Text Styling */
+.card h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0.5rem 0;
+  /* Limits title to 2 lines for uniformity */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card p {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #198754; /* Professional Green for price */
+  margin-bottom: 1rem;
+}
+
+/* The "Goto" Link Button */
+.card a {
+  text-decoration: none;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.card a:hover {
+  background-color: #444;
+}

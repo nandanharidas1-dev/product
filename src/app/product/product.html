@@ -1,0 +1,36 @@
+<div class="product-page">
+  <div class="product-form container">
+    <h3>Add a Product</h3>
+    <form (ngSubmit)="addProduct()" #pform="ngForm" class="row g-2 align-items-end">
+      <div class="col-md-4">
+        <label class="form-label">Title</label>
+        <input name="title" class="form-control" required [(ngModel)]="newProduct.title" />
+      </div>
+      <div class="col-md-2">
+        <label class="form-label">Price</label>
+        <input name="price" type="number" class="form-control" required [(ngModel)]="newProduct.price" />
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Image URL</label>
+        <input name="image" class="form-control" [(ngModel)]="newProduct.image" />
+      </div>
+      <div class="col-md-12">
+        <label class="form-label">Description</label>
+        <textarea name="description" class="form-control" rows="2" [(ngModel)]="newProduct.description"></textarea>
+      </div>
+      <div class="col-md-2">
+        <button class="btn btn-success w-100" type="submit">Add Product</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="card-container">
+    <div class="card" *ngFor="let item of products; trackBy: trackById">
+      <img [src]="item.image || 'https://via.placeholder.com/300x200?text=No+Image'" alt="product Image" class="product-img"/>
+      <h2>{{ item.title }}</h2>
+      <p class="price">${{ item.price }}</p>
+      <p class="desc">{{ item.description }}</p>
+      <a [routerLink]="['/singleview-list', item.id]">View</a>
+    </div>
+  </div>
+</div>

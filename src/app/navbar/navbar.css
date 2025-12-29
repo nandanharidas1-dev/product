@@ -1,0 +1,95 @@
+/* ====== NAVBAR BASE ====== */
+.navbar {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 20px;
+  font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+/* ====== BRAND ====== */
+.navbar-brand {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111 !important;
+  letter-spacing: 0.5px;
+}
+
+.navbar-brand:hover {
+  color: #ff9900 !important;
+}
+
+/* ====== NAV LINKS ====== */
+.navbar-nav .nav-link {
+  color: #333 !important;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 14px;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ff9900 !important;
+}
+
+/* Active link */
+.navbar-nav .nav-link.active {
+  color: #ff9900 !important;
+  font-weight: 600;
+}
+
+/* Disabled */
+.navbar-nav .nav-link.disabled {
+  color: #999 !important;
+}
+
+/* ====== DROPDOWN ====== */
+.dropdown-menu {
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.dropdown-item {
+  font-size: 14px;
+  padding: 10px 16px;
+}
+
+.dropdown-item:hover {
+  background-color: #f3f4f6;
+  color: #111;
+}
+
+/* ====== SEARCH BAR ====== */
+.form-control {
+  width: 260px;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.form-control:focus {
+  border-color: #ff9900;
+  box-shadow: 0 0 0 0.15rem rgba(255, 153, 0, 0.25);
+}
+
+/* ====== SEARCH BUTTON ====== */
+.btn-outline-success {
+  color: #111;
+  border-color: #ff9900;
+  background-color: #ff9900;
+  font-weight: 600;
+}
+
+.btn-outline-success:hover {
+  background-color: #e68a00;
+  border-color: #e68a00;
+  color: #111;
+}
+
+/* ====== MOBILE ====== */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
